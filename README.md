@@ -1,10 +1,10 @@
-# Proud Little Baker
+# The Dough Escaped
 
 [![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/ddsopian018-hue/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 [![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/ddsopian018-hue/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-A tiny earnest kitchen robot, dusted head-to-toe in flour with a tilted chef hat, stands on the counter and proudly hoists a hilariously lopsided sourdough loaf overhead — one apologetic nub, one great drooping bulge, one burst-open crack — beside a tipped flour sack and its own floury footprints.
+The yeast won: a giant risen dough blob with alarmed eyes has burst out of its bowl and taken over the counter, dripping over the edge, while the tiny flour-dusted robot surfs on top of it — rolling pin raised like a rodeo rider, chef hat flying off, sweat drops in the air. A mini loaf flees the scene on tiny legs beside the tipped yeast packet that started it all. Technique: unioned-ellipse dough silhouette with a live face, thumbnail-readable single gag, drawn by a supersampled rasterizer.
 
 ## Run it
 
